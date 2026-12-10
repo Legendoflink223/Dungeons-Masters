@@ -299,3 +299,9 @@ object-fit: contain;
         width: 100%;
     }
 }
+.Home-Header {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
