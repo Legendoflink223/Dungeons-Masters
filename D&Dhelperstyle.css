@@ -258,3 +258,44 @@ object-fit: contain;
     height: auto;
     margin: 20px 0 20px auto;
 }
+.Info-Row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+.Info-Text {
+    flex: 1;
+    line-height: 1.8;
+    text-align: left;
+}
+.Info-Row img {
+    width: 35%;
+    max-width: 350px;
+    height: auto;
+    margin: 0;
+
+    border: 2px solid gold;
+    border-radius: 12px;
+}
+@media (max-width: 768px) {
+
+    .Info-Row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .Info-Row img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .Info-Text {
+        width: 100%;
+    }
+}
